@@ -4,7 +4,7 @@ summary:
   One key enabler of Multi-Robot Systems (MRS) is each robots' ability to share information with other robots within its communication range. This materializes as a communication network that enables cooperation within MRS to pursue a desired collective behavior via a given cooperative control framework. This research topic focus on **how to optimize the network topology of MRS's communication network, emphasizing on resilience and privacy preservation**.
 # tags:
 #   - Deep Learning
-date: '2024-04-27T00:00:20Z'
+date: '2024-06-01T00:00:20Z'
 
 # Optional external URL for project (replaces project detail page).
 external_link: ''

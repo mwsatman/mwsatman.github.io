@@ -9,8 +9,8 @@ authors:
 date: '2024-05-04T03:11:20.434981Z'
 publishDate: '2024-05-04T03:11:20.434981Z'
 publication_types:
-- article
-publication: '*IEEE Robotics and Automation Letters* - **Early Access**'
+- article-journal
+publication: '*IEEE Robotics and Automation Letters*'
 doi: ''
 abstract: This paper considers the problem of formation
   control of multi-robot systems represented by a graph featuring

@@ -1,10 +1,10 @@
 ---
-title: Persistent Monitoring for Agriculture
+title: Persistent Monitoring for Agriculture and Environmental Monitoring
 summary: 
   The deployment of a group of robots equipped with sensors for monitoring, also known as a robotic sensor network, is a promising technological solution to solve time-critical societal and environmental issues. This research topic focus on **how to deploy a robotic sensor network to persistently and effectively monitor multiple locations of interest in a large field represented by grids**.
 # tags:
 #   - Deep Learning
-date: '2024-04-27T00:00:01Z'
+date: '2024-08-01T00:00:01Z'
 
 # Optional external URL for project (replaces project detail page).
 external_link: ''

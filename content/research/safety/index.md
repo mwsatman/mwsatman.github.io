@@ -6,7 +6,7 @@ summary:
   This research topic focus on **how to guarantee safety deployment of MRS under multiple objectives within an unstructured environment**.
 # tags:
 #   - Deep Learning
-date: '2024-04-27T00:00:10Z'
+date: '2025-08-07T00:00:10Z'
 
 # Optional external URL for project (replaces project detail page).
 external_link: ''
@@ -46,3 +46,5 @@ This research topic focus on **how to guarantee safety deployment of MRS under m
 - [[RAL2024a](../../publication/keyumarsi-2024/)]
   Proposed an online synthesis of barrier function for collision avoidance with LiDAR data via Gaussian Process Regression.
 
+- [[RAS2025](../../publication/keyumarsi-2025/)]
+  Proposed additional circulation constraint for control barrier function to alleviate deadlock.

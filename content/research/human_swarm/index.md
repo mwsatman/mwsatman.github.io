@@ -7,7 +7,7 @@ summary:
   This research topic focus on **how to improve Human-MRS interaction with emphasis on trust, transparency, and minimizing human workload.**
 # tags:
 #   - Deep Learning
-date: '2024-04-27T00:00:00Z'
+date: '2020-04-01T00:00:00Z'
 
 # Optional external URL for project (replaces project detail page).
 external_link: ''

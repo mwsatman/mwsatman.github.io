@@ -17,12 +17,12 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Postdoctoral Researcher
+role: Assistant Professor
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: TIERS, University of Turku
-    url: https://tiers.utu.fi/the-team
+  - name: University of Turku
+    url: https://www.utu.fi/en/people/widhi-atman
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include distributed control of networked systems, human–swarm interaction, and dissipative-based control.
@@ -30,8 +30,11 @@ bio: My research interests include distributed control of networked systems, hum
 # Interests to show in About widget
 interests:
   - Distributed control of networked systems
-  - Dissipative-based control
+  - Multi-robot systems
+  - Network topology (graph theory)
+  - Safety-guaranteed control
   - Human–Swarm interaction
+  - Dissipative-based control
 
 # Education to show in About widget
 education:
@@ -105,6 +108,9 @@ social:
   #     header: true
   - icon: graduation-cap # Alternatively, use `google-scholar` icon from `ai` icon pack
     icon_pack: fas
+    link: https://www.utu.fi/en/people/widhi-atman
+  - icon: google-scholar # Alternatively, use `google-scholar` icon from `ai` icon pack
+    icon_pack: ai
     link: https://scholar.google.com/citations?user=prk2x00AAAAJ&hl=en
   - icon: orcid
     icon_pack: fab
@@ -126,12 +132,15 @@ social:
 highlight_name: true
 ---
 
-I am a Postdoctoral Researcher at Robotics and Automation System, University of Turku, Finland, where I work with Prof. Tomi Westerlund in his research group [Turku Intelligent Embedded and Robotic Systems (TIERS)](https://tiers.utu.fi/tiers-home/).
+I am an Assistant Professor (Tenure Track) at Robotics and Autonomous System, University of Turku (UTU), Finland.
 {style="text-align: justify;"}
 
-Currently, I am also a Visiting Researcher at Tampere University, Finland, where
-I have been part of Assoc. Prof. Azwirman Gusrialdi's research group of [Intelligent Networked Systems (IINES)](https://research.tuni.fi/iines/) and I have been active in developing and maintaining the [Networked Robotics Laboratory](https://research.tuni.fi/iines/nebolab/).
-I received my Dr.Eng degree from Tokyo Institute of Technology, Japan, under the supervision of by Prof. Masayuki Fujita and Prof. Takeshi Hatanaka. 
+Prior to this role, I was a Postdoctoral Researcher (2024-2025) at the same unit in UTU, where I work with Prof. Tomi Westerlund in his research group [Turku Intelligent Embedded and Robotic Systems (TIERS)](https://tiers.utu.fi/tiers-home/).
+I was also a Postdoctoral Research Fellow (2020-2024) at Tampere University (TUNI), Finland.
+At TUNI, I was part of Assoc. Prof. Azwirman Gusrialdi's research group of [Intelligent Networked Systems (IINES)](https://research.tuni.fi/iines/), where I also helped develop and maintain the [Networked Robotics Laboratory](https://research.tuni.fi/iines/nebolab/).
+{style="text-align: justify;"}
+
+I received my Dr.Eng degree from Tokyo Institute of Technology (now Institute of Science Tokyo), Japan, under the supervision of by Prof. Masayuki Fujita and Prof. Takeshi Hatanaka. 
 {style="text-align: justify;"}
 
 <!-- I am a [Postdoctoral Research Fellow](https://www.tuni.fi/en/widhi-atman) at the Faculty of Engineering and Natural Sciences, Tampere University, Finland. 
