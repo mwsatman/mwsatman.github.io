@@ -1,0 +1,55 @@
+# Research projects Widhi took part in (not as PI). Used in two places:
+#   CV page      -> "Participation in research projects" (all projects below, in this order)
+#   topic pages  -> "Related projects" (research.toml: projects = ["id", ...])
+# Hide the CV list: show_in_cv = false (the topic pages keep theirs). Then run build.py.
+# years = project period, not Widhi's own period. Amounts are for the whole project unless the text says otherwise.
+# Sources: acknowledgments in the papers + research.fi, KAKEN, tuni.fi (looked up 2026-12-31)
+show_in_cv = false
+
+[[project]]
+id = "diwa"
+title = "Digital Waters (DIWA) Flagship"
+years = "2024 – 2028"
+funder = "Research Council of Finland, Flagship Programme"
+grant = "359247"
+lead = "Led by the University of Oulu; director at the University of Turku: Petteri Alho"
+amount = "€2,110,497 (University of Turku share)"
+url = "https://research.fi/en/results/funding/80604"
+
+[[project]]
+id = "profi7"
+title = "System-on-Chip and Wireless Technology for Intelligent Machines"
+years = "2023 – 2028"
+funder = "Research Council of Finland, PROFI 7 profiling action at Tampere University"
+amount = "€3.5 million"
+url = "https://www.tuni.fi/en/tau/news-and-events/profiling-areas-focus-developing-increasingly-efficient-and-safe-autonomous"
+
+[[project]]
+id = "resilient-cps"
+title = "Resilient Distributed Optimization for Cyber-Physical Systems"
+years = "9/2020 – 8/2024"
+funder = "Research Council of Finland, Academy Project"
+grant = "330073"
+lead = "PI: Azwirman Gusrialdi, Tampere University"
+amount = "€414,721"
+url = "https://research.fi/en/results/funding/27464"
+
+[[project]]
+id = "kakenhi-18H01459"
+title = "Mutual Learning Distributed Control Systems toward Human-Robotic Network Collaborations"
+years = "4/2018 – 3/2021"
+funder = "JSPS KAKENHI, Grant-in-Aid for Scientific Research (B)"
+grant = "18H01459"
+lead = "PI: Masayuki Fujita, Tokyo Institute of Technology (later the University of Tokyo)"
+amount = "¥16,250,000"
+url = "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-18H01459/"
+
+[[project]]
+id = "kakenhi-15H04019"
+title = "Hierarchical Cooperative Control of Human-Mobile Sensor Networks for Environmental Monitoring"
+years = "4/2015 – 3/2018"
+funder = "JSPS KAKENHI, Grant-in-Aid for Scientific Research (B)"
+grant = "15H04019"
+lead = "PI: Masayuki Fujita, Tokyo Institute of Technology"
+amount = "¥16,380,000"
+url = "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-15H04019/"

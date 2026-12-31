@@ -2,6 +2,7 @@
 # slug    = page address /research/<slug>/ (same as the old Hugo site)
 # summary = shown on the Research list AND at the top of the topic page; **bold**, *italic*, [link](url)
 # body    = optional extra paragraphs, only on the topic page (blank line = new paragraph)
+# projects = related projects; ids from projects.toml
 # papers  = key results; tags are paper labels from extras.toml and link to the paper pages
 
 [[topic]]
@@ -15,6 +16,7 @@ papers = [
   { tags = ["RAL2024a"], text = "Online synthesis of barrier functions for collision avoidance with LiDAR data via Gaussian process regression." },
   { tags = ["RAS2025"], text = "Additional circulation constraint for control barrier functions to alleviate deadlock." },
 ]
+projects = ["profi7", "resilient-cps"]
 
 [[topic]]
 slug = "monitoring_agriculture"
@@ -25,7 +27,9 @@ summary = """The deployment of a group of robots equipped with sensors for monit
 papers = [
   { tags = ["AGRICONTROL2022", "ACCESS2024"], text = "Layered control framework combining a task allocation strategy (modified ant-colony optimization) and a Voronoi-based coverage control approach." },
   { tags = ["CASE2024"], text = "Improved task allocation strategy by relaxation of the original non-smooth objective functions." },
+  { tags = ["ASCC2026"], text = "Review of scalable Wi-Fi mesh networking (hardware, routing protocols, middleware) and communication-aware control for multi-robot riverine monitoring." },
 ]
+projects = ["diwa", "profi7", "resilient-cps"]
 
 [[topic]]
 slug = "network_topology"
@@ -37,6 +41,7 @@ papers = [
   { tags = ["CDC2021", "TNSE2022"], text = "A distributed approach that lets each node 1) estimate strongly connected components (SCCs), 2) verify the absence of strong connectivity, and 3) propose new links to ensure strong connectivity, without a prior strong-connectivity assumption or knowledge of the overall network topology (privacy preservation)." },
   { tags = ["ECC2024"], text = "An extension of the above approach to spatially distributed networks." },
 ]
+projects = ["profi7", "resilient-cps"]
 
 [[topic]]
 slug = "human_swarm"
@@ -49,3 +54,4 @@ papers = [
   { tags = ["AIM2017", "CSM2020"], text = "Communication delay in human–MRS interaction (dissipativity-based approach)." },
   { tags = ["CPHS2019"], text = "User studies and system identification of the human operator in different interaction setups: evidence that the human model can be treated as a dissipative process, and of how the operator's perceived workload changes with the communication network topology." },
 ]
+projects = ["kakenhi-18H01459", "kakenhi-15H04019"]

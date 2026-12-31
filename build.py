@@ -9,6 +9,7 @@ Sources (edit these):
   data/news.toml          news on the home page
   data/videos.toml        "Selected videos" on the home page (thumbnails in img/videos/)
   data/research.toml      research topics -> /research/ and /research/<slug>/
+  data/projects.toml      research projects -> CV list and "Related projects" on the topic pages
   data/publications.bib   papers (made by zotero_export.py from Zotero "My Publications")
   data/extras.toml        per paper, matched by DOI: label, slug, pdf/code/video links, image
   src/<name>.html         any other page, e.g. src/teaching.html -> /teaching/, src/cv.html -> /cv/
@@ -279,10 +280,32 @@ def build_publications(pubs):
                    "/publication/", title_of(p))
 
 
+# ---------------------------------------------------------------- projects
+def project_item(p, full=False):
+    """One <li>. full (CV) also shows who led it and the amount."""
+    title = f'<a href="{esc(p["url"])}">{esc(p["title"])}</a>' if p.get("url") else esc(p["title"])
+    funder = esc(p["funder"]) + (f', grant {esc(p["grant"])}' if p.get("grant") else "") + "."
+    more = ""
+    if full:
+        more = "".join(f" <br> {esc(line)}." for line in
+                       (p.get("lead"), f'Funding: {p["amount"]}' if p.get("amount") else "") if line)
+    return (f'  <li><span class="when">{esc(p["years"])}</span><div><strong>{title}</strong>'
+            f'<p>{funder}{more}</p></div></li>')
+
+
+def projects_cv():
+    data = load_toml("projects.toml")
+    if not data.get("show_in_cv") or not data.get("project"):
+        return ""
+    return ('<h2>Participation in research projects</h2>\n<ul class="entries">\n'
+            + "\n".join(project_item(p, full=True) for p in data["project"]) + "\n</ul>")
+
+
 # ---------------------------------------------------------------- research
 def build_research(pubs):
     by_label = {p["x"]["label"]: p for p in pubs if p["x"].get("label")}
     topics = load_toml("research.toml").get("topic", [])
+    projects = {p["id"]: p for p in load_toml("projects.toml").get("project", [])}
     cards = []
     for t in topics:
         url = f"/research/{t['slug']}/"
@@ -308,6 +331,12 @@ def build_research(pubs):
         body = "".join(f"<p>{md(b)}</p>\n" for b in t.get("body", "").split("\n\n") if b.strip())
         caption = f"<figcaption>{esc(t['caption'])}</figcaption>" if t.get("caption") else ""
         results = (f'<h2>Key results</h2>\n<ul class="findings">\n' + "\n".join(items) + "\n</ul>") if items else ""
+        for i in t.get("projects", []):
+            if i not in projects:
+                print(f"warning: research.toml ({t['slug']}): no project with id {i}")
+        related = [project_item(projects[i]) for i in t.get("projects", []) if i in projects]
+        if related:
+            results += '\n<h2>Related projects</h2>\n<ul class="entries">\n' + "\n".join(related) + "\n</ul>"
         content = f"""<article class="topic-page">
 <p class="crumbs"><a href="/research/">Research</a></p>
 <h1>{esc(t['title'])}</h1>
@@ -364,6 +393,7 @@ def build_pages():
         src = SRC / f"{name}.html"
         if src.exists():
             body = re.sub(r"\A\s*<!--.*?-->\s*", "", src.read_text(encoding="utf-8"), flags=re.S)
+            body = body.replace("<!-- build:projects -->", projects_cv())
             write_page(f"{name}/index.html", f"{label} · {SITE}", body, f"/{name}/")
 
 

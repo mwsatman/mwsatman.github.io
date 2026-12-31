@@ -13,6 +13,7 @@ Plain static site (HTML + CSS, no framework), served by GitHub Pages at
 | `src/layout.html` | Frame shared by all pages: header, menu, footer |
 | `style.css` | All styling (colours at the top; dark mode follows the visitor's system) |
 | `data/research.toml` | Research topics: title, image, summary, key results with paper labels |
+| `data/projects.toml` | Research projects: list on the CV page (`show_in_cv = false` hides it) and "Related projects" on topic pages |
 | `data/news.toml` | News on the home page |
 | `data/extras.toml` | Per paper, matched by DOI: label (e.g. `RAL2024a`), page address (`slug`), PDF/code/video links, image, `selected = true` (★, "selected only" filter) |
 | `img/` | Photo, research images, favicon (keep images ≤ ~1000 px wide) |
