@@ -1,0 +1,24 @@
+# News items, newest are sorted to the top automatically.
+# date: free text that sorts well, e.g. "2025-08" or "2025-08-07"
+# text: one line; links as [text](url), **bold**, *italic*
+# Delete all items to hide the News section.
+
+[[news]]
+date = "2026-09"
+text = "Teaching the new course DTEK2100 Introduction to Mobile Robotics at the University of Turku ([teaching](/teaching/))."
+
+[[news]]
+date = "2026-06"
+text = "Paper on Wi-Fi mesh architectures for multi-robot communication in riverine monitoring presented at ASCC 2026 ([paper](/publication/liyanage-2026/))."
+
+[[news]]
+date = "2025-09"
+text = "Started as Assistant Professor (Tenure Track) at the Department of Computing, University of Turku."
+
+[[news]]
+date = "2025-08"
+text = "Paper on circulation-embedded control barrier functions published in *Robotics and Autonomous Systems* ([paper](/publication/keyumarsi-2025/))."
+
+[[news]]
+date = "2025-03"
+text = "Received a Scandinavia-Japan Sasakawa Foundation travel grant for a research visit to Japan on remote monitoring via drones."

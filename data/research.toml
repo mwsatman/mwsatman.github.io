@@ -1,0 +1,51 @@
+# Research topics. Order here = order on the Research page.
+# slug    = page address /research/<slug>/ (same as the old Hugo site)
+# summary = shown on the Research list AND at the top of the topic page; **bold**, *italic*, [link](url)
+# body    = optional extra paragraphs, only on the topic page (blank line = new paragraph)
+# papers  = key results; tags are paper labels from extras.toml and link to the paper pages
+
+[[topic]]
+slug = "safety"
+title = "Safety-Critical Distributed Optimization of MRS with Multiple Objectives"
+image = "img/safety.webp"
+caption = "Formation maintenance (with rigid and flexible edges) and collision avoidance"
+summary = """Traditionally, augmenting additional objectives and constraints commonly requires a redesign of the existing cooperative control framework. Recently, an emerging approach via control barrier functions (CBF) allows a more streamlined way to incorporate multiple objectives and safety requirements as constraints within an optimization problem. This research topic focuses on **how to guarantee safe deployment of MRS under multiple objectives within an unstructured environment**."""
+papers = [
+  { tags = ["CCTA2022", "RAL2024b"], text = "Distributed approach via barrier functions that encapsulates the requirements for formation maintenance and collision avoidance." },
+  { tags = ["RAL2024a"], text = "Online synthesis of barrier functions for collision avoidance with LiDAR data via Gaussian process regression." },
+  { tags = ["RAS2025"], text = "Additional circulation constraint for control barrier functions to alleviate deadlock." },
+]
+
+[[topic]]
+slug = "monitoring_agriculture"
+title = "Persistent Monitoring for Agriculture and Environmental Monitoring"
+image = "img/monitoring.webp"
+caption = ""
+summary = """The deployment of a group of robots equipped with sensors for monitoring, also known as a robotic sensor network, is a promising technological solution to solve time-critical societal and environmental issues. This research topic focuses on **how to deploy a robotic sensor network to persistently and effectively monitor multiple locations of interest in a large field represented by grids**."""
+papers = [
+  { tags = ["AGRICONTROL2022", "ACCESS2024"], text = "Layered control framework combining a task allocation strategy (modified ant-colony optimization) and a Voronoi-based coverage control approach." },
+  { tags = ["CASE2024"], text = "Improved task allocation strategy by relaxation of the original non-smooth objective functions." },
+]
+
+[[topic]]
+slug = "network_topology"
+title = "Distributed Topology Analysis and Control of Communication Networks within Multi-Robot Systems"
+image = "img/topology.webp"
+caption = "Distributed link addition to ensure strong connectivity"
+summary = """One key enabler of multi-robot systems (MRS) is each robot's ability to share information with other robots within its communication range. This materializes as a communication network that enables cooperation within the MRS to pursue a desired collective behavior via a given cooperative control framework. This research topic focuses on **how to optimize the topology of the MRS communication network, with emphasis on resilience and privacy preservation**."""
+papers = [
+  { tags = ["CDC2021", "TNSE2022"], text = "A distributed approach that lets each node 1) estimate strongly connected components (SCCs), 2) verify the absence of strong connectivity, and 3) propose new links to ensure strong connectivity, without a prior strong-connectivity assumption or knowledge of the overall network topology (privacy preservation)." },
+  { tags = ["ECC2024"], text = "An extension of the above approach to spatially distributed networks." },
+]
+
+[[topic]]
+slug = "human_swarm"
+title = "Human-Centered Design for Human–MRS Interaction"
+image = "img/human_swarm.webp"
+caption = "Passivity-short-based human–swarm interaction"
+summary = """The cooperation between a multi-robot system (MRS) and a human operator can alleviate existing limitations on the MRS's autonomy, e.g., the human operator can provide an alternative in a deadlock where the only feasible solution is to do nothing. To promote scalability and reduce the human's workload, it is desirable for the operator to control only a small set of the robots or provide only a high-level command. This research topic focuses on **how to improve human–MRS interaction with emphasis on trust, transparency, and minimizing human workload**."""
+papers = [
+  { tags = ["IJIRA2018", "ISCS2018"], text = "A dissipativity-based control framework for human–MRS interaction that guarantees stability and fulfilment of the control objective in cooperative transportation." },
+  { tags = ["AIM2017", "CSM2020"], text = "Communication delay in human–MRS interaction (dissipativity-based approach)." },
+  { tags = ["CPHS2019"], text = "User studies and system identification of the human operator in different interaction setups: evidence that the human model can be treated as a dissipative process, and of how the operator's perceived workload changes with the communication network topology." },
+]

@@ -1,0 +1,45 @@
+# "Selected videos" on the home page, in this order.
+# id      = YouTube video id (the part after youtu.be/ or watch?v=)
+# title   = short caption
+# paper   = optional paper label from extras.toml -> adds a link to the paper page
+# Thumbnail: img/videos/<id>.webp (480x270). For a new video, save the
+# YouTube thumbnail https://i.ytimg.com/vi/<id>/hqdefault.jpg there (cropped to 16:9).
+
+[[video]]
+id = "69W5bmbBVcI"
+title = "Circulation-embedded CBF: safe navigation without deadlock"
+paper = "RAS2025"
+
+[[video]]
+id = "amya5eBOnvM"
+title = "Safe formation control with rigid and elastic edges"
+paper = "RAL2024b"
+
+[[video]]
+id = "T_68wJbRJgY"
+title = "LiDAR-based online CBF synthesis in unknown environments"
+paper = "RAL2024a"
+
+[[video]]
+id = "_9uSeqm2JZw"
+title = "Establishing strong connectivity in spatially distributed networks"
+paper = "ECC2024"
+
+[[video]]
+id = "mQMrcyroplk"
+title = "Resilient leader-follower consensus against cyber-attacks"
+paper = "TCNS2024"
+
+[[video]]
+id = "Ke9bf71z-pQ"
+title = "Communication-efficient formation maintenance with a safety certificate"
+paper = "CCTA2022"
+
+[[video]]
+id = "KFgY-qIJx5Y"
+title = "Persistent monitoring for indoor farming"
+paper = "AGRICONTROL2022"
+
+[[video]]
+id = "4yrfyOfJU4g"
+title = "Get Inspired by Research: Faculty of Technology (University of Turku)"

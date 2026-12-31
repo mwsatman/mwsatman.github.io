@@ -1,10 +1,11 @@
-# IDEs
+# local preview / editors
 .idea/
-
-# Hugo
-resources/
+.vscode/
+__pycache__/
+# old Hugo build output (if still on disk)
 public/
-jsconfig.json
-node_modules/
-go.sum
+resources/
 .hugo_build.lock
+jsconfig.json
+go.sum
+node_modules/

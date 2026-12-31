@@ -1,0 +1,157 @@
+# Extras per paper, matched by DOI (lower or upper case both fine).
+# For a paper without a DOI, use its BibTeX key instead, e.g. [fikri2024].
+# label    = short tag shown before the title; research.toml refers to papers by this label
+# pdf/code/video = extra links (the DOI link is added automatically)
+# slug     = address of the paper page: /publication/<slug>/ (kept from the old Hugo site; new papers get one automatically)
+# image    = picture shown on the paper page (path inside img/)
+# selected = true  -> one of the ten most important papers (badge + "selected only" filter)
+# title / venue = override what Zotero has
+
+# Circulation-embedded Control Barrier Function for safe navigation: A s
+["10.1016/j.robot.2025.105132"]
+selected = true
+label = "RAS2025"
+slug = "keyumarsi-2025"
+pdf = "https://www.sciencedirect.com/science/article/pii/S0921889025002295"
+video = "https://youtu.be/69W5bmbBVcI"
+
+# A Two-Layer Control Framework for Persistent Monitoring of a Large Are
+["10.1109/access.2023.3349319"]
+selected = true
+label = "ACCESS2024"
+slug = "atman-2024"
+image = "img/monitoring.webp"
+
+# A Distributed Algorithm to Establish Strong Connectivity in Spatially 
+["10.23919/ecc64448.2024.10590986"]
+selected = true
+label = "ECC2024"
+slug = "atman-2024-a"
+pdf = "https://trepo.tuni.fi/handle/10024/210631"
+video = "https://www.youtube.com/watch?v=_9uSeqm2JZw"
+
+# Efficient Multi-Robot Task Allocation with Nonsmooth Objective Functio
+["10.1109/case59546.2024.10711560"]
+label = "CASE2024"
+slug = "fikri-2024"
+pdf = "https://trepo.tuni.fi/handle/10024/211896"
+
+# LiDAR-Based Online Control Barrier Function Synthesis for Safe Navigat
+["10.1109/lra.2023.3339059"]
+selected = true
+label = "RAL2024a"
+slug = "keyumarsi-2024"
+video = "https://youtu.be/T_68wJbRJgY"
+
+# Safety-Guaranteed Distributed Formation Control of Multi-Robot Systems
+["10.1109/lra.2024.3471460"]
+selected = true
+label = "RAL2024b"
+slug = "pham-2024"
+video = "https://www.youtube.com/watch?v=amya5eBOnvM"
+image = "img/safety.webp"
+
+# Minimizing The Global Waiting Time of Swarm UAV Network for Efficient 
+["10.1109/incitest59455.2023.10396909"]
+slug = "priandana-2023"
+
+# Implementation of Modified Ant-Colony Optimization Algorithm Using Cra
+["10.1109/incitest59455.2023.10397008"]
+slug = "priandana-2023-c"
+
+# Resilient Design of Leader-Follower Consensus Against Cyber-Attacks
+["10.1109/tcns.2023.3332778"]
+label = "TCNS2024"
+slug = "sadabadi-2023"
+pdf = "https://urn.fi/URN:NBN:fi:tuni-202311159677"
+video = "https://www.youtube.com/watch?v=mQMrcyroplk"
+
+# Asymptotically Stable Discrete-Time Observer for State-of-Charge Estim
+["10.1109/icamimia60881.2023.10427837"]
+slug = "septanto-2023"
+
+# Finite-Time Distributed Algorithms for Verifying and Ensuring Strong C
+["10.1109/tnse.2022.3200466"]
+selected = true
+label = "TNSE2022"
+slug = "atman-2022"
+image = "img/topology.webp"
+
+# Communication-Efficient Formation Maintenance for Multi-Robot System w
+["10.1109/ccta49430.2022.9966113"]
+label = "CCTA2022"
+slug = "aynala-2022"
+pdf = "https://urn.fi/URN:NBN:fi:tuni-202301171452"
+video = "https://youtu.be/Ke9bf71z-pQ"
+
+# Persistent Monitoring for Indoor Farming Using Static and Mobile Senso
+["10.1016/j.ifacol.2022.11.127"]
+label = "AGRICONTROL2022"
+slug = "priandana-2022"
+pdf = "https://urn.fi/URN:NBN:fi:tuni-202212078932"
+video = "https://www.youtube.com/watch?v=KFgY-qIJx5Y"
+
+# Distributed Algorithms for Verifying and Ensuring Strong Connectivity 
+["10.1109/cdc45484.2021.9683729"]
+label = "CDC2021"
+slug = "atman-2021"
+pdf = "https://trepo.tuni.fi/handle/10024/220507"
+code = "https://github.com/TUNI-IINES/dist-strong-connectivity"
+
+# Coordination of Robot Teams Over Long Distances: From Georgia Tech to 
+["10.1109/mcs.2020.2990515"]
+selected = true
+label = "CSM2020"
+slug = "funada-2020"
+
+# On Passivity-Shortage of Human Operators for A Class of Semi-autonomou
+["10.1016/j.ifacol.2019.01.008"]
+selected = true
+label = "CPHS2019"
+slug = "atman-2019"
+
+# Motion Synchronization for Semi-Autonomous Robotic Swarm with a Passiv
+["10.1007/s41315-018-0056-8"]
+selected = true
+label = "IJIRA2018"
+slug = "atman-2018"
+image = "img/human_swarm.webp"
+
+# Two Variations of Passivity-Short-Based Semi-Autonomous Robotic Swarms
+["10.23919/siceiscs.2018.8330150"]
+label = "ISCS2018"
+slug = "atman-2018-a"
+
+# ロボット間の通信遅れを考慮した人間 — ロボティックネットワークの協調制御：受動性アプローチ
+["10.9746/sicetr.53.663"]
+label = "SICE2017"
+title = "Cooperative Control of Human-Robotic Network under Inter-Robot Communication Delay: A Passivity Approach (in Japanese)"
+venue = "Transactions of the Society of Instrument and Control Engineers"
+slug = "chun-shi-2017"
+
+# Passivity-Based Control of Human-Robotic Networks with Inter-Robot Com
+["10.1109/aim.2017.8014087"]
+label = "AIM2017"
+slug = "yamauchi-2017"
+
+# Design and Implementation of Gain-Scheduling Flight Control System on 
+["10.1109/iceei.2015.7352504"]
+slug = "atman-2015"
+
+# Gain-Scheduling Design for Three-Loop Attitude Control System
+["10.1109/icsengt.2014.7111776"]
+slug = "atman-2014"
+
+# Automated Microaneurysm Detection Using Mathematical Morphology
+["10.1109/icici-bme.2011.6108606"]
+slug = "purwita-2011"
+
+# Review on Scalable Wi-Fi Mesh Architectures for Robust Multi-Robot Communication
+["10.1109/ascc70886.2026.11702177"]
+label = "ASCC2026"
+title = "Review on Scalable Wi-Fi Mesh Architectures for Robust Multi-Robot Communication in Riverine Monitoring"
+selected = true
+
+# Persistent Monitoring of Large Dispersed Areas Using Drone Swarms
+["10.1007/978-3-032-19008-6_5"]
+label = "FINDRONES2026"
